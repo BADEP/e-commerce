@@ -15,9 +15,6 @@
     "depends": ["website_sale"],
     "data": ["templates/website_sale.xml"],
     "assets": {
-        "web.assets_frontend": [
-            "/website_sale_require_legal/static/src/scss/website_sale_require_legal.scss",
-        ],
         "website.website_builder_assets": [
             "website_sale_require_legal/static/src/website_builder/**/*",
         ],
